@@ -4,11 +4,28 @@ type SectionProps = {
   eyebrow?: string;
   title: string;
   children: ReactNode;
+  id?: string;
+  border?: "none" | "dashed" | "solid";
 };
 
-export function Section({ eyebrow, title, children }: SectionProps) {
+export function Section({
+  eyebrow,
+  title,
+  children,
+  id,
+  border = "solid",
+}: SectionProps) {
+  const borderClass =
+    border === "none"
+      ? ""
+      : border === "dashed"
+      ? "border-t border-dashed border-neutral-200"
+      : "border-t border-neutral-200";
+
+  const className = [borderClass, "py-10 lg:py-12"].filter(Boolean).join(" ");
+
   return (
-    <section className="border-t border-neutral-200 py-10 lg:py-12">
+    <section id={id} className={className}>
       <div className="max-w-6xl mx-auto px-6">
         {eyebrow ? (
           <p className="text-xs font-medium tracking-[0.18em] text-neutral-500 uppercase">
@@ -28,4 +45,3 @@ export function Section({ eyebrow, title, children }: SectionProps) {
     </section>
   );
 }
-

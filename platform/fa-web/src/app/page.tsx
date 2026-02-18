@@ -45,7 +45,7 @@ export default function MarketingHome() {
       </section>
 
       {/* Institutional Brief */}
-      <Section eyebrow="Brief" title="Institutional brief" border="none">
+      <Section eyebrow="Brief" title="Institutional brief">
         <p className="max-w-3xl text-sm leading-relaxed text-neutral-800">
           The Institute focuses on making the invisible scaffolding of an
           institution explicit: boundaries, constitutional layers, authority
