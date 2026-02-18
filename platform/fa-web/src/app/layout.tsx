@@ -28,9 +28,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className="bg-white text-neutral-900">
+      <body className="bg-neutral-50 text-neutral-900">
         <SiteHeader />
-        <main className="min-h-[70vh]">{children}</main>
+        <main className="bg-white">{children}</main>
         <SiteFooter />
       </body>
     </html>
